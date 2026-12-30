@@ -67,6 +67,7 @@
 - [Optimizilla](https://imagecompressor.com/) - online image optimizer uses a smart combination of the best optimization;
 - [Favicon](https://favicon.io/) - favicon generators;
 - [Type Scale](https://type-scale.com/) - visual type scale calculator;
+- [LobbyClip Photo Layout](https://www.lobbyclip.com/) - combine two photos and download a PNG layout for free without an account; separate AI video generation is paid;
 
 ## Github repositories
 
